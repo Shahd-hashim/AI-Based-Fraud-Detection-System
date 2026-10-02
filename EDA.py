@@ -2,7 +2,6 @@ from pyspark.sql.functions import col
 import pandas as pd
 import numpy as np
 
-
 def perform_eda(df, sample_size=10000):
 
     print("\n1. BASIC STATISTICS")
